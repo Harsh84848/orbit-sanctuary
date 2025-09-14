@@ -1,0 +1,25 @@
+{
+  "resourceType": "CodeSystem",
+  "url": "https://nrces.in/namaste/CodeSystem/NAMASTE",
+  "version": "2025-09-13T10:19:51.699Z",
+  "name": "NAMASTE",
+  "status": "active",
+  "content": "complete",
+  "concept": [
+    {
+      "code": "NAM-0001",
+      "display": "Abhyanga",
+      "definition": "Oil massage therapy"
+    },
+    {
+      "code": "NAM-0002",
+      "display": "Shirodhara",
+      "definition": "Oil pouring therapy on forehead"
+    },
+    {
+      "code": "NAM-0003",
+      "display": "Nasya",
+      "definition": "Nasal administration of medicine"
+    }
+  ]
+}
